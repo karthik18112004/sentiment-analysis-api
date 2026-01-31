@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+transformers
+datasets
+torch
+pandas
+scikit-learn
+streamlit
+requests
